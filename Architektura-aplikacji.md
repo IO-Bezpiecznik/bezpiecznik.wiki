@@ -1,5 +1,3 @@
-# Architektura aplikacji
-
 ![application_architecture_diagram](https://github.com/IO-Bezpiecznik/assets/blob/main/application_architecture_diagram.png)
 
 # Spis treści
